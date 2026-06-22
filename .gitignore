@@ -1,0 +1,9 @@
+# MATLAB build artifacts
+*.mat
+*.asv
+*.m~
+slprj/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
